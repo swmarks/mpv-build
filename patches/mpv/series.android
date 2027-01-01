@@ -57,3 +57,4 @@
 # Where the codec reports no rendered frames, the frames the display held too
 # long go unseen: frame-drop-count and the log say unknown instead of 0.
 0163-vo-mediacodec-a-drop-count-nobody-saw-is-unknown.patch
+9002-matroska-a-quicktime-ac4.patch
